@@ -121,7 +121,7 @@ I build systems that actually ship — not concept pieces.
 - Designing scalable workflow automation pipelines
 - Contributing to open-source VFX pipeline tools
 
-*Last updated: 2026-12-18 00:13:07 UTC
+*Last updated: 2026-12-19 00:12:45 UTC
 
 ---
 
